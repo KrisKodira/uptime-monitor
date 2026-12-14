@@ -93,11 +93,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sebastian-zitzmann.de.ico",
     "slug": "sebastian-zitzmann",
     "status": "down",
-    "uptime": "80.61%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.96%",
+    "uptime": "80.60%",
+    "uptimeDay": "90.32%",
+    "uptimeWeek": "98.62%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "99.93%",
     "time": 1353,
     "timeDay": 0,
     "timeWeek": 1396,
@@ -106,7 +106,7 @@
     "dailyMinutesDown": {
       "2026-03-23": 164,
       "2026-08-15": 42,
-      "2026-12-14": 1
+      "2026-12-14": 139
     }
   },
   {
@@ -966,7 +966,7 @@
     "status": "up",
     "uptime": "95.52%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "70.25%",
+    "uptimeWeek": "71.62%",
     "uptimeMonth": "90.44%",
     "uptimeYear": "95.52%",
     "time": 1879,
@@ -1096,7 +1096,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/khl-neometis.de.ico",
     "slug": "khl",
     "status": "up",
-    "uptime": "99.48%",
+    "uptime": "99.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.21%",
